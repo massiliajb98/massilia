@@ -1,0 +1,81 @@
+:root {
+    --primary-color: #f8e1d4; /* Light pink */
+    --secondary-color: #d4a5a5; /* Soft rose */
+    --accent-color: #f5c6cb; /* Blush */
+    --text-color: #333; /* Dark gray */
+    --font-family: 'Arial', sans-serif; /* Default font */
+    --header-height: 60px; /* Height of the header */
+    --footer-height: 50px; /* Height of the footer */
+}
+
+.header {
+    background-color: var(--primary-color);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: var(--header-height);
+}
+
+.header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.header .menu-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.hero {
+    background-image: url('../assets/images/hero-bg.jpg'); /* Replace with actual image path */
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.about, .products, .contact {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.card {
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.footer {
+    background-color: var(--primary-color);
+    text-align: center;
+    padding: 10px;
+    height: var(--footer-height);
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero {
+        height: 300px;
+    }
+
+    .card {
+        margin: 5px;
+    }
+}

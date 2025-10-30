@@ -1,0 +1,13 @@
+:root {
+    --primary-color: #f8e1f4; /* Light pink */
+    --secondary-color: #d1a6c9; /* Soft lavender */
+    --accent-color: #f1c40f; /* Gold */
+    --text-color: #333333; /* Dark gray */
+    --background-color: #ffffff; /* White */
+    --font-family: 'Poppins', sans-serif; /* Custom font */
+    --font-size-base: 16px; /* Base font size */
+    --font-size-large: 24px; /* Large font size */
+    --font-size-small: 14px; /* Small font size */
+    --border-radius: 8px; /* Border radius for buttons and cards */
+    --transition-speed: 0.3s; /* Transition speed for hover effects */
+}

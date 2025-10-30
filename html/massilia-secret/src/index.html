@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Massilia's Secret</title>
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/layout.css">
+    <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+    <header>
+        <!-- Include header component -->
+        <div id="header"></div>
+    </header>
+    
+    <main>
+        <!-- Include hero component -->
+        <div id="hero"></div>
+        
+        <!-- Include about component -->
+        <div id="about"></div>
+        
+        <!-- Include products component -->
+        <div id="products"></div>
+        
+        <!-- Include contact component -->
+        <div id="contact"></div>
+    </main>
+    
+    <footer>
+        <!-- Include footer component -->
+        <div id="footer"></div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script>
+        // Load components dynamically
+        document.getElementById('header').innerHTML = await (await fetch('components/header.html')).text();
+        document.getElementById('hero').innerHTML = await (await fetch('components/hero.html')).text();
+        document.getElementById('about').innerHTML = await (await fetch('components/about.html')).text();
+        document.getElementById('products').innerHTML = await (await fetch('components/products.html')).text();
+        document.getElementById('contact').innerHTML = await (await fetch('components/contact.html')).text();
+        document.getElementById('footer').innerHTML = await (await fetch('components/footer.html')).text();
+    </script>
+</body>
+</html>
